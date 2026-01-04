@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "employee-directory-backend"
+version = "0.1.0"
+description = "Backend for Employee Directory"
+authors = ["Saksham <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.110.0"
+uvicorn = "^0.27.1"
+pymongo = "^4.6.1"
+python-dotenv = "^1.0.1"
+pydantic = {extras = ["email"], version = "^2.12.5"}
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.1.1"
+ruff = "^0.2.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
